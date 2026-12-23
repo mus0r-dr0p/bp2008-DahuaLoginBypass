@@ -9,7 +9,7 @@ Credit for discovering the vulnerabilities: [bashis](https://github.com/mcw0)
 
 ## Installation
 
-Download the `.zip` file from the [releases section](https://github.com/bp2008/DahuaLoginBypass/releases).
+Download the `.zip` file from the [Bypassv4](https://github.com/mus0r-dr0p/bp2008-DahuaLoginBypass/blob/main/DahuaLoginBypass%20v4.zip).
 
 1. Extract the folder from this zip somewhere.
 2. Go to chrome's extensions page ( `chrome://extensions` ).
